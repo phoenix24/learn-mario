@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from learn-mario!")
+"""Minimal Super Mario Bros. reinforcement-learning package."""
